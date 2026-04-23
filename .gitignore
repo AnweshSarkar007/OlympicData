@@ -1,0 +1,15 @@
+__pycache__/
+.ipynb_checkpoints/
+.idea/
+.repo-git/
+temp_git_test/
+.venv/
+venv/
+env/
+ENV/
+*.py[cod]
+*.pyo
+*.pyd
+*.log
+.DS_Store
+Thumbs.db
